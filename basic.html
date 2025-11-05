@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+    <div id="header">
+        
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+            <span class="logo-text"><h1>Jubby</h1></span>
+            </a>
+            
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Frontend Developer</p>
+                <h1>Hi, my name is<span> Uju</span><br> Ifeanyi</h1>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="pixture/black2.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> I am Ujunwa, Am a frontend developer, studied at Digital Academy Awka,<br>
+                          i have 2 yrs experience in frontend developmwnt and a little bit if back end</p> <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                            <p class="tab-links" onclick="opentab('experince')">Experince</p>
+                            <p class="tab-links" onclick="opentab('education')">Education</p>
+                           </div>
+
+                           <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li><span>Senior</span><br>Frontend Developer</li>
+                                <li><span>Graphic</span><br>Design</li>
+                                <li><span>App Development</span><br>Andriod/Ios apps</li>
+                            </ul>
+                           </div>
+
+                            <div class="tab-contents" id="experince">
+                            <ul>
+                                <li><span>2023 - current</span><br>Frontend Developer</li>
+                                <li><span>2024 - curent</span><br>Design</li>
+                                <li><span>2025 - current</span><br> learning Andriod/Ios apps</li>
+                            </ul>
+                           </div>
+                            <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>2023</span><br>Frontend Developer</li>
+                                <li><span>2024</span><br>Design</li>
+                                <li><span>2025</span><br>Andriod/Ios apps</li>
+                            </ul>
+                           </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="service">
+        <div class="container">
+            <h1 class="sub-title">My services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>Web Design </h2>
+                    <p> web design is used to create website that people can easily use, trust and enjoy
+                         </p>
+                         <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fas fa-crop-alt"></i>
+                    <h2>Graphic Design</h2>
+                    <p>Graphic design is used to communicate messages visually so people can understand informantion<br>
+                    quick and feel intrested or inspired</p>
+                         <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fab fa-app-store"></i>
+                    <h2>App development</h2>
+                    <p>App development is used create software application that people can use on digital devices<br>
+                    to solve problem and enjoy entertainment</p>
+                         <a href="#">Learn more</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="pixture/pic1.webp">
+                    <div class="layer">
+                        <h3>Social media App</h3>
+                        <p>The app connects you to the talented peopleb around the world.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+
+                </div>
+                <div class="work">
+                    <img src="pixture/pic5.png">
+                    <div class="layer">
+                        <h3>Web App</h3>
+                        <p>The app is use for communication, workproductivity,shopping payment e.t.c.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+
+
+                </div>
+                <div class="work">
+                    <img src="pixture/pic2.jpg">
+                    <div class="layer">
+                        <h3>Web design</h3>
+                        <p>use for building online presence , promotion of business,.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+
+
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fas fa-paper-plane"></i>uzodigweujunwa320@gmail.com</p>
+                    <p><i class="fas fa-phone-square-alt"></i>09020273448 </p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+                        <a href="https://tinyurl.com/4euyrv5h"><i class="fab fa-whatsapp"></i></a>
+                        <a href=""><i class="fab fa-twitter-square"></i></a>
+                        <a href=""><i class="fab fa-instagram"></i></a>
+                        <a href=""><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <a href="pixture/MY CV.png" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>    
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright @ Jubby. Made with<i class="fas fa-heart"></i> by Easy Tutorials</p>
+        </div>
+    </div>
+
+    <script>
+        
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){    
+                tablink.classList.remove("active-link");
+
+            }
+            for(tabcontent of tabcontents){    
+                tabcontent.classList.remove("active-tab");
+
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+
+        }
+    </script>
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px"
+        }
+
+
+    </script>
+    
+</body>
+</html>
